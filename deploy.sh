@@ -1,2 +1,3 @@
 #!/bin/sh
-echo deploy
+echo "agent line"
+printf  "$DEPLOY_KEY" | sha256sum
